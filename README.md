@@ -1,59 +1,76 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# IMPLEMENTASI CRUD RESTFUL API MENGGUNAKAN AJAX
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+## 1. Pendahuluan
 
-## About Laravel
+Project ini dibuat sebagai bentuk implementasi CRUD (Create, Read, Update, Delete) menggunakan Laravel RESTful API dan AJAX. Aplikasi digunakan untuk mengelola data mahasiswa, mulai dari menambahkan, menampilkan, mengubah, hingga menghapus data yang tersimpan di database.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Penggunaan AJAX memungkinkan proses pertukaran data antara halaman web dan server tanpa harus melakukan pemuatan ulang halaman secara keseluruhan.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## 2. Tujuan
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Tujuan dari pembuatan project ini adalah:
+1. Memahami penerapan RESTful API pada Laravel.
+2. Mengimplementasikan proses CRUD menggunakan metode HTTP.
+3. Menghubungkan frontend dengan backend menggunakan Fetch API.
+4. Mengelola data mahasiswa menggunakan database MySQL.
+5. Menerapkan validasi form dan notifikasi menggunakan SweetAlert2.
 
-## Learning Laravel
+## 3. Teknologi yang Digunakan
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+1. Laravel 12 sebagai framework backend.
+2. PHP 8.2 sebagai bahasa pemrograman.
+3. MySQL sebagai sistem pengelolaan database.
+4. Bootstrap 5 untuk membangun tampilan antarmuka.
+5. JavaScript Fetch API untuk proses AJAX.
+6. SweetAlert2 untuk notifikasi dan konfirmasi.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 4. Implementasi Sistem
 
-## Laravel Sponsors
+Aplikasi ini memiliki empat fungsi utama CRUD, yaitu:
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- Create (POST): Menambahkan data mahasiswa melalui form.
+- Read (GET): Mengambil dan menampilkan data mahasiswa dari database.
+- Update (PUT): Memperbarui data mahasiswa yang sudah tersimpan.
+- Delete (DELETE): Menghapus data mahasiswa dari database.
 
-### Premium Partners
+Seluruh proses tersebut dilakukan melalui halaman web dengan bantuan Fetch API yang terhubung ke Laravel RESTful API.
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+## 5. Database
 
-## Contributing
+Nama database: `db_mahasiswa_ajax`
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Nama tabel: `mahasiswas`
 
-## Code of Conduct
+Struktur tabel terdiri dari:
+- id
+- nim
+- nama
+- prodi
+- created_at
+- updated_at
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## 6. Cara Menjalankan Aplikasi
 
-## Security Vulnerabilities
+1. Clone repository dari GitHub.
+2. Jalankan perintah `composer install`.
+3. Salin `.env.example` menjadi `.env`.
+4. Sesuaikan konfigurasi database pada file `.env`.
+5. Jalankan `php artisan key:generate`.
+6. Jalankan `php artisan migrate`.
+7. Jalankan aplikasi menggunakan `php artisan serve`.
+8. Buka `http://127.0.0.1:8000` melalui browser.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## 7. Kesimpulan
 
-## License
+Melalui project ini, proses pengelolaan data mahasiswa dapat dilakukan menggunakan Laravel RESTful API yang terintegrasi dengan AJAX. Setiap fungsi CRUD dapat dijalankan melalui halaman web tanpa perlu memuat ulang halaman. Project ini juga menerapkan validasi form dan SweetAlert2 untuk membantu memberikan informasi kepada pengguna selama menggunakan aplikasi.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## 8. Identitas Pembuat
+
+Nama: Elizabet
+
+Mata Kuliah: Rekayasa Web
+
+Tugas: Pertemuan 12 – Implementasi CRUD API Menggunakan AJAX
+
+Repository GitHub:  
+https://github.com/elizabetyolandaong-svg/mahasiswa_ajax
